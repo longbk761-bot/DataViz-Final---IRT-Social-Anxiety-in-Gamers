@@ -1,0 +1,10 @@
+# Python 3.11 - 3.13 (tested with 3.13). Install with:  pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+girth==0.8.0          # independent cross-check of the GRM estimates (notebook 03)
+jupyter               # notebooks (or use the VS Code Jupyter extension)
+ipykernel
+nbclient              # used by run_all.py
+nbformat

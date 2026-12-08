@@ -1,0 +1,50 @@
+{
+  "flow": [
+    [
+      "Raw survey responses",
+      13464
+    ],
+    [
+      "Accepted consent",
+      13050
+    ],
+    [
+      "Removed duplicate submissions",
+      13000
+    ],
+    [
+      "Complete on all 17 SPIN items",
+      12384
+    ],
+    [
+      "Plausible Hours (0-112 per week)",
+      12350
+    ]
+  ],
+  "n_final": 12350,
+  "gender": {
+    "Male": 11630,
+    "Female": 675,
+    "Other": 45
+  },
+  "age_median": 20.0,
+  "age_iqr": [
+    18.0,
+    22.0
+  ],
+  "motive": {
+    "Having fun": 4910,
+    "Improving": 4489,
+    "Winning": 1906,
+    "Relaxing": 595,
+    "Other": 450
+  },
+  "hours_band": {
+    "0-10": 2795,
+    "11-20": 4881,
+    "21-30": 2765,
+    "31-40": 1077,
+    "41+": 832
+  },
+  "hours_median": 20.0
+}
